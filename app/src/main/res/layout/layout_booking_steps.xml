@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:elevation="2dp"
+    android:paddingVertical="16dp">
+
+    <!-- Step 1 -->
+    <TextView
+        android:id="@+id/tvStep1Num"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_step_active"
+        android:gravity="center"
+        android:text="@string/step_1"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/vLine1"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvStep1Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/step_layanan"
+        android:textColor="@color/primary_blue"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/tvStep1Num"
+        app:layout_constraintStart_toStartOf="@+id/tvStep1Num"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep1Num" />
+
+    <!-- Line 1 -->
+    <View
+        android:id="@+id/vLine1"
+        android:layout_width="40dp"
+        android:layout_height="2dp"
+        android:layout_marginHorizontal="4dp"
+        android:background="@color/border_color"
+        app:layout_constraintBottom_toBottomOf="@+id/tvStep1Num"
+        app:layout_constraintEnd_toStartOf="@+id/tvStep2Num"
+        app:layout_constraintStart_toEndOf="@+id/tvStep1Num"
+        app:layout_constraintTop_toTopOf="@+id/tvStep1Num" />
+
+    <!-- Step 2 -->
+    <TextView
+        android:id="@+id/tvStep2Num"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_step_inactive"
+        android:gravity="center"
+        android:text="@string/step_2"
+        android:textColor="@color/text_grey"
+        app:layout_constraintEnd_toStartOf="@+id/vLine2"
+        app:layout_constraintStart_toEndOf="@+id/vLine1"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvStep2Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/step_waktu"
+        android:textColor="@color/text_grey"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="@+id/tvStep2Num"
+        app:layout_constraintStart_toStartOf="@+id/tvStep2Num"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep2Num" />
+
+    <!-- Line 2 -->
+    <View
+        android:id="@+id/vLine2"
+        android:layout_width="40dp"
+        android:layout_height="2dp"
+        android:layout_marginHorizontal="4dp"
+        android:background="@color/border_color"
+        app:layout_constraintBottom_toBottomOf="@+id/tvStep2Num"
+        app:layout_constraintEnd_toStartOf="@+id/tvStep3Num"
+        app:layout_constraintStart_toEndOf="@+id/tvStep2Num"
+        app:layout_constraintTop_toTopOf="@+id/tvStep2Num" />
+
+    <!-- Step 3 -->
+    <TextView
+        android:id="@+id/tvStep3Num"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_step_inactive"
+        android:gravity="center"
+        android:text="@string/step_3"
+        android:textColor="@color/text_grey"
+        app:layout_constraintEnd_toStartOf="@+id/vLine3"
+        app:layout_constraintStart_toEndOf="@+id/vLine2"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvStep3Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/step_lokasi"
+        android:textColor="@color/text_grey"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="@+id/tvStep3Num"
+        app:layout_constraintStart_toStartOf="@+id/tvStep3Num"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep3Num" />
+
+    <!-- Line 3 -->
+    <View
+        android:id="@+id/vLine3"
+        android:layout_width="40dp"
+        android:layout_height="2dp"
+        android:layout_marginHorizontal="4dp"
+        android:background="@color/border_color"
+        app:layout_constraintBottom_toBottomOf="@+id/tvStep3Num"
+        app:layout_constraintEnd_toStartOf="@+id/tvStep4Num"
+        app:layout_constraintStart_toEndOf="@+id/tvStep3Num"
+        app:layout_constraintTop_toTopOf="@+id/tvStep3Num" />
+
+    <!-- Step 4 -->
+    <TextView
+        android:id="@+id/tvStep4Num"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_step_inactive"
+        android:gravity="center"
+        android:text="@string/step_4"
+        android:textColor="@color/text_grey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/vLine3"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvStep4Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/step_konfirmasi"
+        android:textColor="@color/text_grey"
+        android:textSize="11sp"
+        app:layout_constraintEnd_toEndOf="@+id/tvStep4Num"
+        app:layout_constraintStart_toStartOf="@+id/tvStep4Num"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep4Num" />
+
+    <!-- Bottom Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="16dp"
+        android:background="@color/border_color"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep1Label" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

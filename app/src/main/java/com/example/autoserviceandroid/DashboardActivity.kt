@@ -64,8 +64,8 @@ class DashboardActivity : AppCompatActivity() {
         }
 
         llNavBooking.setOnClickListener {
-            // Booking opens a new activity flow, not a fragment
-            val intent = Intent(this, BookingTimeActivity::class.java)
+            // Booking opens the new fragment-based activity flow
+            val intent = Intent(this, BookingFlowActivity::class.java)
             startActivity(intent)
         }
 

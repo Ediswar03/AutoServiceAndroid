@@ -5,6 +5,7 @@
     <string name="subtitle_service">Service kendaraan jadi\nlebih mudah</string>
     <string name="btn_login">Login</string>
     <string name="btn_register">Daftar Akun</string>
+    <string name="btn_back">Kembali</string>
 
     <!-- Login Screen Strings -->
     <string name="login_title">Login</string>
@@ -19,6 +20,17 @@
     <string name="facebook">Facebook</string>
     <string name="dont_have_account">Belum punya akun? </string>
     <string name="register_now">Daftar sekarang</string>
+
+    <!-- Register Screen Strings -->
+    <string name="register_title">Daftar Akun</string>
+    <string name="register_subtitle">Lengkapi data diri Anda untuk memulai</string>
+    <string name="label_name">Nama Lengkap</string>
+    <string name="hint_name">Masukkan nama lengkap</string>
+    <string name="label_phone">Nomor Telepon</string>
+    <string name="hint_phone">Masukkan nomor telepon</string>
+    <string name="btn_register_action">Daftar Sekarang</string>
+    <string name="already_have_account">Sudah punya akun? </string>
+    <string name="login_now">Login di sini</string>
 
     <!-- Dashboard Strings -->
     <string name="label_location">Lokasi Anda</string>
@@ -37,6 +49,7 @@
     <string name="bengkel_terdekat">Bengkel Terdekat</string>
     <string name="lihat_semua">Lihat Semua</string>
     <string name="bengkel_name">Bengkel Sejahtera Motor</string>
+    <string name="bengkel_name_sample">Bengkel Sejahtera Motor</string>
     <string name="bengkel_distance">1.2 km</string>
     <string name="bengkel_rating">4.8</string>
     <string name="bengkel_address">Jl. Merdeka No. 123, Jakarta</string>
@@ -70,4 +83,78 @@
     <string name="lainnya">Lainnya</string>
     <string name="desc_lainnya">Layanan lainnya</string>
     <string name="btn_lanjutkan">Lanjutkan</string>
+    <string name="pilih_tanggal">Pilih Tanggal</string>
+    <string name="pilih_jam">Pilih Jam</string>
+    <string name="pilih_bengkel">Pilih Bengkel</string>
+    <string name="catatan_opsional">Catatan Tambahan (Opsional)</string>
+    <string name="hint_catatan">Contoh: Rem bunyi saat diinjak...</string>
+
+    <!-- Days and Times -->
+    <string name="day_sel">Sel</string>
+    <string name="date_21_mei">21 Mei</string>
+    <string name="day_rab">Rab</string>
+    <string name="date_22_mei">22 Mei</string>
+    <string name="day_kam">Kam</string>
+    <string name="date_23_mei">23 Mei</string>
+    <string name="day_jum">Jum</string>
+    <string name="date_24_mei">24 Mei</string>
+    <string name="day_sab">Sab</string>
+    <string name="date_25_mei">25 Mei</string>
+
+    <string name="time_08_00">08:00</string>
+    <string name="time_09_00">09:00</string>
+    <string name="time_10_00">10:00</string>
+    <string name="time_11_00">11:00</string>
+    <string name="time_13_00">13:00</string>
+    <string name="time_14_00">14:00</string>
+    <string name="time_15_00">15:00</string>
+
+    <!-- Step Numbers -->
+    <string name="step_1">1</string>
+    <string name="step_2">2</string>
+    <string name="step_3">3</string>
+    <string name="step_4">4</string>
+
+    <!-- Confirmation Screen Strings -->
+    <string name="order_summary">Ringkasan Pesanan</string>
+    <string name="label_vehicle">Kendaraan</string>
+    <string name="label_service">Layanan</string>
+    <string name="label_time">Waktu</string>
+    <string name="label_workshop">Bengkel</string>
+    <string name="btn_confirm_booking">Konfirmasi Booking</string>
+    <string name="sample_date_time">Rab, 22 Mei - 10:00</string>
+    <string name="label_date">Tanggal</string>
+    <string name="label_jam">Jam</string>
+    <string name="estimasi_biaya">Estimasi Biaya</string>
+    <string name="label_catatan">Catatan</string>
+    <string name="summary_payment_desc">Pembayaran dilakukan setelah service selesai</string>
+    <string name="btn_pesan_sekarang">Pesan Sekarang</string>
+
+    <!-- Profile & History Strings -->
+    <string name="profile_title">Profile</string>
+    <string name="history_title">Riwayat Service</string>
+    <string name="history_detail_title">Detail Riwayat</string>
+    <string name="booking_detail_title">Detail Booking</string>
+    <string name="label_status">Status</string>
+    <string name="label_booking_id">Booking ID</string>
+    <string name="label_booking_made">Booking Dibuat</string>
+    <string name="label_mekanik">Mekanik</string>
+    <string name="label_total_biaya">Total Biaya</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_selesai">Selesai</string>
+    <string name="filter_dibatalkan">Dibatalkan</string>
+    <string name="label_my_vehicle">Kendaraan Saya</string>
+    <string name="btn_tambah">Tambah</string>
+    <string name="label_my_account">Akun Saya</string>
+    <string name="label_my_address">Alamat Saya</string>
+    <string name="label_payment_method">Metode Pembayaran</string>
+    <string name="label_settings">Pengaturan</string>
+
+    <!-- Sample Data for Previews -->
+    <string name="sample_user_name">Andi Pratama</string>
+    <string name="sample_user_email">andi.pratama@email.com</string>
+    <string name="sample_user_phone">0812 3456 7890</string>
+    <string name="sample_vehicle_name">Honda Vario 125</string>
+    <string name="sample_vehicle_plat">B 1234 ABC</string>
+    <string name="sample_vehicle_year">Tahun 2020</string>
 </resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_booking"
+    app:startDestination="@id/bookingServiceFragment">
+
+    <fragment
+        android:id="@+id/bookingServiceFragment"
+        android:name="com.example.autoserviceandroid.BookingServiceFragment"
+        android:label="BookingServiceFragment"
+        tools:layout="@layout/fragment_booking_service">
+        <action
+            android:id="@+id/action_bookingServiceFragment_to_bookingTimeFragment"
+            app:destination="@id/bookingTimeFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookingTimeFragment"
+        android:name="com.example.autoserviceandroid.BookingTimeFragment"
+        android:label="BookingTimeFragment"
+        tools:layout="@layout/fragment_booking_time">
+        <action
+            android:id="@+id/action_bookingTimeFragment_to_bookingLocationFragment"
+            app:destination="@id/bookingLocationFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookingLocationFragment"
+        android:name="com.example.autoserviceandroid.BookingLocationFragment"
+        android:label="BookingLocationFragment"
+        tools:layout="@layout/fragment_booking_location">
+        <action
+            android:id="@+id/action_bookingLocationFragment_to_bookingConfirmationFragment"
+            app:destination="@id/bookingConfirmationFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookingConfirmationFragment"
+        android:name="com.example.autoserviceandroid.BookingConfirmationFragment"
+        android:label="BookingConfirmationFragment"
+        tools:layout="@layout/fragment_booking_confirmation" />
+</navigation>

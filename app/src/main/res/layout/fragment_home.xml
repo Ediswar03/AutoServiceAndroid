@@ -108,17 +108,32 @@
             </LinearLayout>
 
             <!-- Search Bar -->
-            <EditText
+            <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="16dp"
                 android:background="@drawable/bg_search_bar"
-                android:drawableEnd="@drawable/ic_search"
-                android:hint="@string/hint_search"
-                android:importantForAutofill="no"
-                android:inputType="text"
-                android:paddingHorizontal="16dp"
-                android:textSize="14sp" />
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@null"
+                    android:hint="@string/hint_search"
+                    android:importantForAutofill="no"
+                    android:inputType="text"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_search"
+                    app:tint="@color/text_grey" />
+            </LinearLayout>
 
             <!-- Promo Card -->
             <androidx.cardview.widget.CardView
@@ -208,10 +223,13 @@
                 <LinearLayout
                     android:id="@+id/btnMenuBooking"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="match_parent"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
                     android:padding="12dp">
@@ -220,7 +238,8 @@
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:contentDescription="@null"
-                        android:src="@drawable/ic_booking" />
+                        android:src="@drawable/ic_booking"
+                        app:tint="@color/menu_blue" />
 
                     <TextView
                         android:layout_width="wrap_content"
@@ -235,11 +254,15 @@
 
                 <!-- Cari Bengkel -->
                 <LinearLayout
+                    android:id="@+id/btnMenuBengkel"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
                     android:padding="12dp">
@@ -248,7 +271,8 @@
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:contentDescription="@null"
-                        android:src="@drawable/ic_location" />
+                        android:src="@drawable/ic_location"
+                        app:tint="@color/menu_orange" />
 
                     <TextView
                         android:layout_width="wrap_content"
@@ -263,11 +287,15 @@
 
                 <!-- Riwayat Service -->
                 <LinearLayout
+                    android:id="@+id/btnMenuHistory"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
                     android:padding="12dp">
@@ -276,7 +304,8 @@
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:contentDescription="@null"
-                        android:src="@drawable/ic_history" />
+                        android:src="@drawable/ic_history"
+                        app:tint="@color/menu_green" />
 
                     <TextView
                         android:layout_width="wrap_content"
@@ -291,11 +320,15 @@
 
                 <!-- Pembayaran -->
                 <LinearLayout
+                    android:id="@+id/btnMenuPayment"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
                     android:padding="12dp">
@@ -304,7 +337,8 @@
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:contentDescription="@null"
-                        android:src="@drawable/ic_payment" />
+                        android:src="@drawable/ic_payment"
+                        app:tint="@color/menu_purple" />
 
                     <TextView
                         android:layout_width="wrap_content"
@@ -319,11 +353,15 @@
 
                 <!-- Promo -->
                 <LinearLayout
+                    android:id="@+id/btnMenuPromo"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
                     android:padding="12dp">
@@ -332,7 +370,8 @@
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:contentDescription="@null"
-                        android:src="@drawable/ic_promo_menu" />
+                        android:src="@drawable/ic_promo_menu"
+                        app:tint="@color/menu_pink" />
 
                     <TextView
                         android:layout_width="wrap_content"
@@ -347,11 +386,15 @@
 
                 <!-- Bantuan -->
                 <LinearLayout
+                    android:id="@+id/btnMenuHelp"
                     android:layout_width="0dp"
                     android:layout_height="match_parent"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
                     android:padding="12dp">
@@ -360,7 +403,8 @@
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:contentDescription="@null"
-                        android:src="@drawable/ic_help" />
+                        android:src="@drawable/ic_help"
+                        app:tint="@color/menu_orange_light" />
 
                     <TextView
                         android:layout_width="wrap_content"
