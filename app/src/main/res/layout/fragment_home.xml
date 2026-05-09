@@ -42,10 +42,14 @@
         </LinearLayout>
 
         <ImageView
+            android:id="@+id/ivNotification"
             android:layout_width="28dp"
             android:layout_height="28dp"
             android:contentDescription="@null"
             android:src="@drawable/ic_notification"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
@@ -67,10 +71,14 @@
 
             <!-- Location Section -->
             <LinearLayout
+                android:id="@+id/llLocationSelector"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:gravity="center_vertical"
-                android:orientation="horizontal">
+                android:orientation="horizontal"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackground">
 
                 <ImageView
                     android:layout_width="24dp"
@@ -109,13 +117,16 @@
 
             <!-- Search Bar -->
             <LinearLayout
+                android:id="@+id/llSearchBar"
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginTop="16dp"
                 android:background="@drawable/bg_search_bar"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
-                android:paddingHorizontal="16dp">
+                android:paddingHorizontal="16dp"
+                android:clickable="true"
+                android:focusable="true">
 
                 <EditText
                     android:layout_width="0dp"
@@ -135,70 +146,69 @@
                     app:tint="@color/text_grey" />
             </LinearLayout>
 
-            <!-- Promo Card -->
-            <androidx.cardview.widget.CardView
+            <!-- Promo Section Header -->
+            <RelativeLayout
                 android:layout_width="match_parent"
-                android:layout_height="160dp"
+                android:layout_height="wrap_content"
                 android:layout_marginTop="20dp"
-                app:cardCornerRadius="16dp"
-                app:cardElevation="0dp">
+                android:paddingHorizontal="4dp">
 
-                <androidx.constraintlayout.widget.ConstraintLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:background="@color/promo_blue_bg">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Promo Menarik"
+                    android:textColor="@color/text_dark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
 
-                    <TextView
-                        android:id="@+id/tvPromoTitle"
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="16dp"
-                        android:layout_marginTop="16dp"
-                        android:layout_marginEnd="8dp"
-                        android:fontFamily="sans-serif-black"
-                        android:text="@string/promo_title"
-                        android:textColor="@color/white"
-                        android:textSize="18sp"
-                        app:layout_constraintEnd_toStartOf="@id/ivPromoImg"
-                        app:layout_constraintStart_toStartOf="parent"
-                        app:layout_constraintTop_toTopOf="parent" />
+                <TextView
+                    android:id="@+id/tvLihatSemuaPromo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:text="Lihat Semua"
+                    android:textColor="@color/link_blue"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"/>
+            </RelativeLayout>
 
-                    <TextView
-                        android:id="@+id/tvPromoDate"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
-                        android:text="@string/promo_date"
-                        android:textColor="@color/white"
-                        android:textSize="10sp"
-                        app:layout_constraintStart_toStartOf="@id/tvPromoTitle"
-                        app:layout_constraintTop_toBottomOf="@id/tvPromoTitle" />
+            <!-- Promo Slider Section -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/clPromoContainer"
+                android:layout_width="match_parent"
+                android:layout_height="170dp"
+                android:layout_marginTop="12dp"
+                android:clipChildren="false"
+                android:clipToPadding="false">
 
-                    <androidx.appcompat.widget.AppCompatButton
-                        android:layout_width="wrap_content"
-                        android:layout_height="32dp"
-                        android:layout_marginTop="12dp"
-                        android:background="@drawable/btn_primary"
-                        android:paddingHorizontal="16dp"
-                        android:text="@string/btn_lihat_promo"
-                        android:textAllCaps="false"
-                        android:textColor="@color/white"
-                        android:textSize="12sp"
-                        android:textStyle="bold"
-                        app:layout_constraintStart_toStartOf="@id/tvPromoTitle"
-                        app:layout_constraintTop_toBottomOf="@id/tvPromoDate" />
+                <androidx.viewpager2.widget.ViewPager2
+                    android:id="@+id/vpPromo"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:paddingHorizontal="8dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
 
-                    <ImageView
-                        android:id="@+id/ivPromoImg"
-                        android:layout_width="160dp"
-                        android:layout_height="140dp"
-                        android:contentDescription="@null"
-                        android:scaleType="fitEnd"
-                        android:src="@drawable/bg_workshop"
-                        app:layout_constraintBottom_toBottomOf="parent"
-                        app:layout_constraintEnd_toEndOf="parent" />
-                </androidx.constraintlayout.widget.ConstraintLayout>
-            </androidx.cardview.widget.CardView>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/tlIndicator"
+                android:layout_width="wrap_content"
+                android:layout_height="12dp"
+                android:layout_marginTop="8dp"
+                android:layout_gravity="center_horizontal"
+                android:background="@android:color/transparent"
+                app:tabBackground="@drawable/tab_indicator_selector"
+                app:tabIndicatorHeight="0dp"
+                app:tabMaxWidth="12dp"
+                app:tabRippleColor="@null" />
 
             <!-- Menu Utama -->
             <TextView
@@ -223,7 +233,7 @@
                 <LinearLayout
                     android:id="@+id/btnMenuBooking"
                     android:layout_width="0dp"
-                    android:layout_height="match_parent"
+                    android:layout_height="100dp"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
@@ -232,7 +242,7 @@
                     android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="12dp">
+                    android:padding="8dp">
 
                     <ImageView
                         android:layout_width="32dp"
@@ -249,14 +259,16 @@
                         android:text="@string/menu_booking"
                         android:textColor="@color/text_dark"
                         android:textSize="11sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:ellipsize="end" />
                 </LinearLayout>
 
                 <!-- Cari Bengkel -->
                 <LinearLayout
                     android:id="@+id/btnMenuBengkel"
                     android:layout_width="0dp"
-                    android:layout_height="match_parent"
+                    android:layout_height="100dp"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
@@ -265,7 +277,7 @@
                     android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="12dp">
+                    android:padding="8dp">
 
                     <ImageView
                         android:layout_width="32dp"
@@ -282,14 +294,16 @@
                         android:text="@string/menu_bengkel"
                         android:textColor="@color/text_dark"
                         android:textSize="11sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:ellipsize="end" />
                 </LinearLayout>
 
                 <!-- Riwayat Service -->
                 <LinearLayout
                     android:id="@+id/btnMenuHistory"
                     android:layout_width="0dp"
-                    android:layout_height="match_parent"
+                    android:layout_height="100dp"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
@@ -298,7 +312,7 @@
                     android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="12dp">
+                    android:padding="8dp">
 
                     <ImageView
                         android:layout_width="32dp"
@@ -315,14 +329,16 @@
                         android:text="@string/menu_history"
                         android:textColor="@color/text_dark"
                         android:textSize="11sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:ellipsize="end" />
                 </LinearLayout>
 
                 <!-- Pembayaran -->
                 <LinearLayout
                     android:id="@+id/btnMenuPayment"
                     android:layout_width="0dp"
-                    android:layout_height="match_parent"
+                    android:layout_height="100dp"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
@@ -331,7 +347,7 @@
                     android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="12dp">
+                    android:padding="8dp">
 
                     <ImageView
                         android:layout_width="32dp"
@@ -348,14 +364,16 @@
                         android:text="@string/menu_payment"
                         android:textColor="@color/text_dark"
                         android:textSize="11sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:ellipsize="end" />
                 </LinearLayout>
 
                 <!-- Promo -->
                 <LinearLayout
                     android:id="@+id/btnMenuPromo"
                     android:layout_width="0dp"
-                    android:layout_height="match_parent"
+                    android:layout_height="100dp"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
@@ -364,7 +382,7 @@
                     android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="12dp">
+                    android:padding="8dp">
 
                     <ImageView
                         android:layout_width="32dp"
@@ -381,14 +399,16 @@
                         android:text="@string/menu_promo"
                         android:textColor="@color/text_dark"
                         android:textSize="11sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:ellipsize="end" />
                 </LinearLayout>
 
                 <!-- Bantuan -->
                 <LinearLayout
                     android:id="@+id/btnMenuHelp"
                     android:layout_width="0dp"
-                    android:layout_height="match_parent"
+                    android:layout_height="100dp"
                     android:layout_columnWeight="1"
                     android:layout_margin="4dp"
                     android:background="@drawable/bg_menu_card"
@@ -397,7 +417,7 @@
                     android:foreground="?attr/selectableItemBackground"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="12dp">
+                    android:padding="8dp">
 
                     <ImageView
                         android:layout_width="32dp"
@@ -414,7 +434,9 @@
                         android:text="@string/menu_help"
                         android:textColor="@color/text_dark"
                         android:textSize="11sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:ellipsize="end" />
                 </LinearLayout>
 
             </GridLayout>
@@ -434,22 +456,30 @@
                     android:textStyle="bold" />
 
                 <TextView
+                    android:id="@+id/tvLihatSemuaBengkel"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_alignParentEnd="true"
                     android:text="@string/lihat_semua"
                     android:textColor="@color/primary_blue"
                     android:textSize="12sp"
-                    android:textStyle="bold" />
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"/>
             </RelativeLayout>
 
             <androidx.cardview.widget.CardView
+                android:id="@+id/cvBengkelSample"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
                 android:layout_marginBottom="16dp"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="2dp">
+                app:cardElevation="2dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground">
 
                 <LinearLayout
                     android:layout_width="match_parent"

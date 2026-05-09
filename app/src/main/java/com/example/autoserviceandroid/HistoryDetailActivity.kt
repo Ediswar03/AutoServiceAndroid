@@ -17,3 +17,5 @@ class HistoryDetailActivity : AppCompatActivity() {
         }
     }
 }
+
+

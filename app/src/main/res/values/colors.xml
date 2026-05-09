@@ -19,7 +19,11 @@
     <color name="menu_pink">#EC407A</color>
     <color name="menu_orange_light">#FFB74D</color>
 
-    <color name="promo_blue_bg">#1A237E</color>
+    <!-- Promo Specific Colors -->
+    <color name="promo_card_bg">#1C1C1E</color>
+    <color name="promo_yellow">#FFC107</color>
+    <color name="link_blue">#2196F3</color>
+    <color name="promo_text_grey">#A0A0A0</color>
     <color name="rating_yellow">#FFC107</color>
     <color name="status_pending_bg">#FFF3E0</color>
     <color name="status_pending_text">#FF9800</color>

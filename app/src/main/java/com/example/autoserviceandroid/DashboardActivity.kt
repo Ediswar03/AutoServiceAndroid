@@ -64,9 +64,8 @@ class DashboardActivity : AppCompatActivity() {
         }
 
         llNavBooking.setOnClickListener {
-            // Booking opens the new fragment-based activity flow
-            val intent = Intent(this, BookingFlowActivity::class.java)
-            startActivity(intent)
+            loadFragment(BookingFragment())
+            updateBottomNavUI(1)
         }
 
         llNavHistory.setOnClickListener {
@@ -109,6 +108,10 @@ class DashboardActivity : AppCompatActivity() {
                 ivNavHome.setColorFilter(colorPrimary)
                 tvNavHome.setTextColor(colorPrimary)
             }
+            1 -> {
+                ivNavBooking.setColorFilter(colorPrimary)
+                tvNavBooking.setTextColor(colorPrimary)
+            }
             2 -> {
                 ivNavHistory.setColorFilter(colorPrimary)
                 tvNavHistory.setTextColor(colorPrimary)
@@ -120,3 +123,4 @@ class DashboardActivity : AppCompatActivity() {
         }
     }
 }
+

@@ -30,6 +30,22 @@
             android:exported="false" />
 
         <activity
+            android:name=".AddVehicleActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".BookingSuccessActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".WorkshopDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ServiceTrackingActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".DashboardActivity"
             android:exported="false" />
 
@@ -38,30 +54,31 @@
             android:exported="false"
             android:windowSoftInputMode="adjustPan" />
 
-        <activity
-            android:name=".BookingActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".BookingTimeActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".BookingLocationActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".BookingConfirmationActivity"
-            android:exported="false" />
-
-        <activity
-            android:name=".BookingDetailActivity"
-            android:exported="false" />
 
         <activity
             android:name=".HistoryDetailActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".PlaceholderActivity"
+            android:exported="false" />
+
+    
+        <activity android:name=".PromoActivity" android:exported="false" />
+        <activity android:name=".WorkshopListActivity" android:exported="false" />
+        <activity android:name=".PaymentMethodActivity" android:exported="false" />
+        <activity android:name=".HelpCenterActivity" android:exported="false" />
+        <activity android:name=".NotificationActivity" android:exported="false" />
+        <activity android:name=".LocationPickerActivity" android:exported="false" />
+        <activity android:name=".SearchActivity" android:exported="false" />
+
+    
+        <activity android:name=".AccountActivity" android:exported="false" />
+        <activity android:name=".AddressActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+        <activity android:name=".AboutActivity" android:exported="false" />
+
     </application>
 
 </manifest>
+

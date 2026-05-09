@@ -8,3 +8,5 @@ data class Workshop(
     val address: String,
     val imageResId: Int
 )
+
+

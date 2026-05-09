@@ -150,6 +150,65 @@
     <string name="label_payment_method">Metode Pembayaran</string>
     <string name="label_settings">Pengaturan</string>
 
+    <!-- Add Vehicle Strings -->
+    <string name="title_add_vehicle">Tambah Kendaraan</string>
+    <string name="info_kendaraan">Informasi Kendaraan</string>
+    <string name="desc_add_vehicle">Masukkan detail kendaraan Anda dengan benar</string>
+    <string name="label_jenis_kendaraan">Jenis Kendaraan</string>
+    <string name="label_merk">Merk Kendaraan</string>
+    <string name="hint_merk">Contoh: Honda</string>
+    <string name="label_model">Model / Tipe</string>
+    <string name="hint_model">Contoh: Vario 125</string>
+    <string name="label_plat">Nomor Plat</string>
+    <string name="hint_plat">Contoh: B 1234 ABC</string>
+    <string name="label_tahun">Tahun</string>
+    <string name="hint_tahun">Contoh: 2020</string>
+    <string name="btn_simpan_kendaraan">Simpan Kendaraan</string>
+
+    <!-- Success Screen Strings -->
+    <string name="title_booking_success">Booking Berhasil!</string>
+    <string name="desc_booking_success">Pesanan Anda telah diterima. Silakan datang ke bengkel sesuai jadwal.</string>
+    <string name="label_id_booking">ID Booking</string>
+    <string name="label_jadwal">Jadwal Kedatangan</string>
+    <string name="btn_back_home">Kembali ke Beranda</string>
+
+    <!-- Workshop Detail Strings -->
+    <string name="label_lokasi_detail">Lokasi</string>
+    <string name="label_deskripsi">Deskripsi</string>
+    <string name="label_layanan_tersedia">Layanan Tersedia</string>
+    <string name="desc_bengkel_sample">Bengkel resmi dengan mekanik berpengalaman. Melayani servis ringan, ganti oli, tune up, dan perbaikan mesin lainnya untuk semua jenis kendaraan.</string>
+    <string name="btn_booking_now">Booking Sekarang</string>
+    <string name="sample_rating_count">4.8 (120+ Ulasan)</string>
+
+    <!-- Booking List Strings -->
+    <string name="title_booking_list">Booking Saya</string>
+    <string name="status_menunggu">Menunggu</string>
+    <string name="btn_lihat_detail">Lihat Detail</string>
+
+    <!-- Service Tracking Strings -->
+    <string name="title_service_tracking">Tracking Servis</string>
+    <string name="label_service_progress">Progres Servis</string>
+    <string name="status_booking_success">Booking Berhasil</string>
+    <string name="desc_booking_success_track">Pesanan Anda telah dikonfirmasi</string>
+    <string name="status_arrival">Kendaraan Tiba</string>
+    <string name="desc_arrival">Kendaraan sudah berada di bengkel</string>
+    <string name="status_working">Dalam Pengerjaan</string>
+    <string name="desc_working">Mekanik sedang mengerjakan kendaraan Anda</string>
+    <string name="status_ready">Siap Diambil</string>
+    <string name="desc_ready">Servis selesai dan kendaraan siap dibawa pulang</string>
+    <string name="label_running">Sedang berjalan</string>
+    <string name="btn_call_workshop">Hubungi Bengkel</string>
+    <string name="estimasi_selesai">Estimasi Selesai: Hari ini, 14:00</string>
+    <string name="sample_time_1">09:00</string>
+    <string name="sample_time_2">10:15</string>
+
+    <!-- Arrival Type Strings -->
+    <string name="label_tipe_kedatangan">Tipe Kedatangan</string>
+    <string name="servis_bengkel">Servis di Bengkel</string>
+    <string name="home_service">Home Service</string>
+    <string name="desc_home_service">Mekanik datang ke rumah Anda</string>
+    <string name="desc_bengkel_service">Datang langsung ke lokasi bengkel</string>
+
     <!-- Sample Data for Previews -->
     <string name="sample_user_name">Andi Pratama</string>
     <string name="sample_user_email">andi.pratama@email.com</string>

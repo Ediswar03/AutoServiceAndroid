@@ -4,149 +4,214 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="@color/white"
-    android:elevation="2dp"
-    android:paddingVertical="16dp">
+    android:elevation="4dp"
+    android:paddingTop="20dp"
+    android:paddingBottom="12dp">
 
-    <!-- Step 1 -->
-    <TextView
-        android:id="@+id/tvStep1Num"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:background="@drawable/bg_step_active"
-        android:gravity="center"
-        android:text="@string/step_1"
-        android:textColor="@color/white"
-        android:textStyle="bold"
+    <!-- Step 1: Layanan -->
+    <FrameLayout
+        android:id="@+id/flStep1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         app:layout_constraintEnd_toStartOf="@+id/vLine1"
         app:layout_constraintHorizontal_chainStyle="packed"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvStep1Num"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_step_active"
+            android:gravity="center"
+            android:text="@string/step_1"
+            android:textColor="@color/white"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/ivStep1Check"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check_white"
+            android:visibility="gone" />
+    </FrameLayout>
 
     <TextView
         android:id="@+id/tvStep1Label"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
+        android:layout_marginTop="8dp"
         android:text="@string/step_layanan"
         android:textColor="@color/primary_blue"
         android:textSize="11sp"
         android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="@+id/tvStep1Num"
-        app:layout_constraintStart_toStartOf="@+id/tvStep1Num"
-        app:layout_constraintTop_toBottomOf="@+id/tvStep1Num" />
+        app:layout_constraintEnd_toEndOf="@+id/flStep1"
+        app:layout_constraintStart_toStartOf="@+id/flStep1"
+        app:layout_constraintTop_toBottomOf="@+id/flStep1" />
 
     <!-- Line 1 -->
     <View
         android:id="@+id/vLine1"
-        android:layout_width="40dp"
-        android:layout_height="2dp"
-        android:layout_marginHorizontal="4dp"
+        android:layout_width="48dp"
+        android:layout_height="3dp"
+        android:layout_marginHorizontal="2dp"
         android:background="@color/border_color"
-        app:layout_constraintBottom_toBottomOf="@+id/tvStep1Num"
-        app:layout_constraintEnd_toStartOf="@+id/tvStep2Num"
-        app:layout_constraintStart_toEndOf="@+id/tvStep1Num"
-        app:layout_constraintTop_toTopOf="@+id/tvStep1Num" />
+        app:layout_constraintBottom_toBottomOf="@+id/flStep1"
+        app:layout_constraintEnd_toStartOf="@+id/flStep2"
+        app:layout_constraintStart_toEndOf="@+id/flStep1"
+        app:layout_constraintTop_toTopOf="@+id/flStep1" />
 
-    <!-- Step 2 -->
-    <TextView
-        android:id="@+id/tvStep2Num"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:background="@drawable/bg_step_inactive"
-        android:gravity="center"
-        android:text="@string/step_2"
-        android:textColor="@color/text_grey"
+    <!-- Step 2: Waktu -->
+    <FrameLayout
+        android:id="@+id/flStep2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         app:layout_constraintEnd_toStartOf="@+id/vLine2"
         app:layout_constraintStart_toEndOf="@+id/vLine1"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvStep2Num"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_step_inactive"
+            android:gravity="center"
+            android:text="@string/step_2"
+            android:textColor="@color/text_grey"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/ivStep2Check"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check_white"
+            android:visibility="gone" />
+    </FrameLayout>
 
     <TextView
         android:id="@+id/tvStep2Label"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
+        android:layout_marginTop="8dp"
         android:text="@string/step_waktu"
         android:textColor="@color/text_grey"
         android:textSize="11sp"
-        app:layout_constraintEnd_toEndOf="@+id/tvStep2Num"
-        app:layout_constraintStart_toStartOf="@+id/tvStep2Num"
-        app:layout_constraintTop_toBottomOf="@+id/tvStep2Num" />
+        app:layout_constraintEnd_toEndOf="@+id/flStep2"
+        app:layout_constraintStart_toStartOf="@+id/flStep2"
+        app:layout_constraintTop_toBottomOf="@+id/flStep2" />
 
     <!-- Line 2 -->
     <View
         android:id="@+id/vLine2"
-        android:layout_width="40dp"
-        android:layout_height="2dp"
-        android:layout_marginHorizontal="4dp"
+        android:layout_width="48dp"
+        android:layout_height="3dp"
+        android:layout_marginHorizontal="2dp"
         android:background="@color/border_color"
-        app:layout_constraintBottom_toBottomOf="@+id/tvStep2Num"
-        app:layout_constraintEnd_toStartOf="@+id/tvStep3Num"
-        app:layout_constraintStart_toEndOf="@+id/tvStep2Num"
-        app:layout_constraintTop_toTopOf="@+id/tvStep2Num" />
+        app:layout_constraintBottom_toBottomOf="@+id/flStep2"
+        app:layout_constraintEnd_toStartOf="@+id/flStep3"
+        app:layout_constraintStart_toEndOf="@+id/flStep2"
+        app:layout_constraintTop_toTopOf="@+id/flStep2" />
 
-    <!-- Step 3 -->
-    <TextView
-        android:id="@+id/tvStep3Num"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:background="@drawable/bg_step_inactive"
-        android:gravity="center"
-        android:text="@string/step_3"
-        android:textColor="@color/text_grey"
+    <!-- Step 3: Lokasi -->
+    <FrameLayout
+        android:id="@+id/flStep3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         app:layout_constraintEnd_toStartOf="@+id/vLine3"
         app:layout_constraintStart_toEndOf="@+id/vLine2"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvStep3Num"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_step_inactive"
+            android:gravity="center"
+            android:text="@string/step_3"
+            android:textColor="@color/text_grey"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/ivStep3Check"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check_white"
+            android:visibility="gone" />
+    </FrameLayout>
 
     <TextView
         android:id="@+id/tvStep3Label"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
+        android:layout_marginTop="8dp"
         android:text="@string/step_lokasi"
         android:textColor="@color/text_grey"
         android:textSize="11sp"
-        app:layout_constraintEnd_toEndOf="@+id/tvStep3Num"
-        app:layout_constraintStart_toStartOf="@+id/tvStep3Num"
-        app:layout_constraintTop_toBottomOf="@+id/tvStep3Num" />
+        app:layout_constraintEnd_toEndOf="@+id/flStep3"
+        app:layout_constraintStart_toStartOf="@+id/flStep3"
+        app:layout_constraintTop_toBottomOf="@+id/flStep3" />
 
     <!-- Line 3 -->
     <View
         android:id="@+id/vLine3"
-        android:layout_width="40dp"
-        android:layout_height="2dp"
-        android:layout_marginHorizontal="4dp"
+        android:layout_width="48dp"
+        android:layout_height="3dp"
+        android:layout_marginHorizontal="2dp"
         android:background="@color/border_color"
-        app:layout_constraintBottom_toBottomOf="@+id/tvStep3Num"
-        app:layout_constraintEnd_toStartOf="@+id/tvStep4Num"
-        app:layout_constraintStart_toEndOf="@+id/tvStep3Num"
-        app:layout_constraintTop_toTopOf="@+id/tvStep3Num" />
+        app:layout_constraintBottom_toBottomOf="@+id/flStep3"
+        app:layout_constraintEnd_toStartOf="@+id/flStep4"
+        app:layout_constraintStart_toEndOf="@+id/flStep3"
+        app:layout_constraintTop_toTopOf="@+id/flStep3" />
 
-    <!-- Step 4 -->
-    <TextView
-        android:id="@+id/tvStep4Num"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:background="@drawable/bg_step_inactive"
-        android:gravity="center"
-        android:text="@string/step_4"
-        android:textColor="@color/text_grey"
+    <!-- Step 4: Konfirmasi -->
+    <FrameLayout
+        android:id="@+id/flStep4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toEndOf="@+id/vLine3"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvStep4Num"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_step_inactive"
+            android:gravity="center"
+            android:text="@string/step_4"
+            android:textColor="@color/text_grey"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/ivStep4Check"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_check_white"
+            android:visibility="gone" />
+    </FrameLayout>
 
     <TextView
         android:id="@+id/tvStep4Label"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
+        android:layout_marginTop="8dp"
         android:text="@string/step_konfirmasi"
         android:textColor="@color/text_grey"
         android:textSize="11sp"
-        app:layout_constraintEnd_toEndOf="@+id/tvStep4Num"
-        app:layout_constraintStart_toStartOf="@+id/tvStep4Num"
-        app:layout_constraintTop_toBottomOf="@+id/tvStep4Num" />
+        app:layout_constraintEnd_toEndOf="@+id/flStep4"
+        app:layout_constraintStart_toStartOf="@+id/flStep4"
+        app:layout_constraintTop_toBottomOf="@+id/flStep4" />
 
-    <!-- Bottom Divider -->
+    <!-- Bottom Border Divider -->
     <View
         android:layout_width="match_parent"
         android:layout_height="1dp"

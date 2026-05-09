@@ -71,3 +71,5 @@ class WorkshopAdapter(
 
     override fun getItemCount(): Int = workshops.size
 }
+
+

@@ -101,3 +101,5 @@ class BookingTimeFragment : Fragment() {
         unselected.setTextColor(ContextCompat.getColor(requireContext(), R.color.text_dark))
     }
 }
+
+

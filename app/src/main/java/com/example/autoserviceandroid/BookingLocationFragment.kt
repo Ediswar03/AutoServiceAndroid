@@ -72,3 +72,5 @@ class BookingLocationFragment : Fragment() {
         rvWorkshops.adapter = adapter
     }
 }
+
+

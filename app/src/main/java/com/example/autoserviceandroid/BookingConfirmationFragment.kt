@@ -28,7 +28,8 @@ class BookingConfirmationFragment : Fragment() {
         observeData(view)
 
         view.findViewById<View>(R.id.btnConfirm).setOnClickListener {
-            Toast.makeText(requireContext(), "Booking Berhasil!", Toast.LENGTH_LONG).show()
+            val intent = android.content.Intent(requireContext(), BookingSuccessActivity::class.java)
+            startActivity(intent)
             requireActivity().finish()
         }
     }
@@ -67,3 +68,5 @@ class BookingConfirmationFragment : Fragment() {
         }
     }
 }
+
+

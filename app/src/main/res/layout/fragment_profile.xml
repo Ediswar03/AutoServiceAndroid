@@ -129,13 +129,16 @@
                     android:textStyle="bold" />
 
                 <TextView
+                    android:id="@+id/tvAddVehicle"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_alignParentEnd="true"
                     android:text="Tambah"
                     android:textColor="@color/accent_blue"
                     android:textSize="14sp"
-                    android:textStyle="bold" />
+                    android:textStyle="bold"
+                    android:clickable="true"
+                    android:focusable="true" />
             </RelativeLayout>
 
             <!-- Kendaraan Card -->
@@ -215,10 +218,14 @@
 
                 <!-- Akun Saya -->
                 <LinearLayout
+                    android:id="@+id/llMenuAkun"
                     android:layout_width="match_parent"
                     android:layout_height="56dp"
                     android:gravity="center_vertical"
-                    android:orientation="horizontal">
+                    android:orientation="horizontal"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?android:attr/selectableItemBackground">
 
                     <ImageView
                         android:layout_width="24dp"
@@ -243,10 +250,14 @@
 
                 <!-- Metode Pembayaran -->
                 <LinearLayout
+                    android:id="@+id/llMenuPayment"
                     android:layout_width="match_parent"
                     android:layout_height="56dp"
                     android:gravity="center_vertical"
-                    android:orientation="horizontal">
+                    android:orientation="horizontal"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?android:attr/selectableItemBackground">
 
                     <ImageView
                         android:layout_width="24dp"
@@ -271,10 +282,14 @@
 
                 <!-- Alamat Saya -->
                 <LinearLayout
+                    android:id="@+id/llMenuAddress"
                     android:layout_width="match_parent"
                     android:layout_height="56dp"
                     android:gravity="center_vertical"
-                    android:orientation="horizontal">
+                    android:orientation="horizontal"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?android:attr/selectableItemBackground">
 
                     <ImageView
                         android:layout_width="24dp"
@@ -299,10 +314,14 @@
 
                 <!-- Pengaturan -->
                 <LinearLayout
+                    android:id="@+id/llMenuSettings"
                     android:layout_width="match_parent"
                     android:layout_height="56dp"
                     android:gravity="center_vertical"
-                    android:orientation="horizontal">
+                    android:orientation="horizontal"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?android:attr/selectableItemBackground">
 
                     <ImageView
                         android:layout_width="24dp"
@@ -327,10 +346,14 @@
 
                 <!-- Bantuan & FAQ -->
                 <LinearLayout
+                    android:id="@+id/llMenuHelp"
                     android:layout_width="match_parent"
                     android:layout_height="56dp"
                     android:gravity="center_vertical"
-                    android:orientation="horizontal">
+                    android:orientation="horizontal"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?android:attr/selectableItemBackground">
 
                     <ImageView
                         android:layout_width="24dp"
@@ -355,10 +378,14 @@
 
                 <!-- Tentang AutoService -->
                 <LinearLayout
+                    android:id="@+id/llMenuAbout"
                     android:layout_width="match_parent"
                     android:layout_height="56dp"
                     android:gravity="center_vertical"
-                    android:orientation="horizontal">
+                    android:orientation="horizontal"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?android:attr/selectableItemBackground">
 
                     <ImageView
                         android:layout_width="24dp"

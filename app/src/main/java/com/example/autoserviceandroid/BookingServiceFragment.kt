@@ -92,3 +92,5 @@ class BookingServiceFragment : Fragment() {
         unselected.setBackgroundResource(R.drawable.bg_edittext)
     }
 }
+
+
